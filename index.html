@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Space Snake</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">Orbital Arcade</p>
+            <h1>Space Snake</h1>
+          </div>
+          <div class="actions">
+            <button id="pause-button" class="ghost-button" type="button">Pause</button>
+            <button id="restart-button" class="ghost-button" type="button">Restart</button>
+          </div>
+        </div>
+
+        <div class="stats" aria-label="Game status">
+          <div class="stat">
+            <span class="stat-label">Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Sector</span>
+            <strong id="sector-size">16 x 16</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">State</span>
+            <strong id="status">Running</strong>
+          </div>
+        </div>
+
+        <div class="board-shell">
+          <div
+            id="board"
+            class="board"
+            role="grid"
+            aria-label="Snake game board"
+            tabindex="0"
+          ></div>
+        </div>
+
+        <p id="message" class="message">Collect planets, grow the snake, and use space to pause.</p>
+
+        <div class="controls" aria-label="Touch controls">
+          <button class="control-button" type="button" data-direction="up">Up</button>
+          <div class="controls-row">
+            <button class="control-button" type="button" data-direction="left">Left</button>
+            <button class="control-button" type="button" data-direction="down">Down</button>
+            <button class="control-button" type="button" data-direction="right">Right</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+  </html>
